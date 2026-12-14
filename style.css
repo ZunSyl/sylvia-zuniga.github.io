@@ -160,7 +160,7 @@ ul.main-menu li a.active {
 }
 
 /* Prevent headers from hiding under sticky nav */
-#pictures h3 {
+#gallery h3 {
   scroll-margin-top: 110px;
 }
 
@@ -172,13 +172,13 @@ ul.main-menu li a.active {
 }
 
 /* Give headings enough space in case of native (hash) jumps */
-#pictures h2,
-#pictures h3 {
+#gallery h2,
+#gallery h3 {
   scroll-margin-top: calc(var(--nav-h, 64px) + 56px); /* navbar + dropdown button */
 }
 
 /* Ensure headings in Pictures land clear of the bars (CSS fallback) */
-#pictures h3 {
+#gallery h3 {
   scroll-margin-top: 200px; /* safe default; JS will tighten this dynamically */
 }
 
